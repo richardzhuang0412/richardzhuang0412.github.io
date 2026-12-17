@@ -1,6 +1,17 @@
 ---
 ---
 
+@misc{anthropic_anvil,
+    abbr={Safeguards},
+    author = {Nate Rahn* and Chawin Sitawarin* and David Huang* and Richard Zhuang and Yousef Nassar and Sunny Duan and Erik Jones and Milad Nasr and Nicholas Carlini and Andreas Terzis and Javier Rando},
+    title = {Strengthening our Safeguards with Frontier Automated Red-Teaming},
+    selected={true},
+    author_limit={4},
+    year = {2026},
+    blog={https://safeguards.anthropic.com/2026/automated-red-teaming/},
+    abstract={We introduce Anvil, Anthropic's internal automated red-teaming system, which uses Claude to autonomously iterate on attacks against our safeguards. We evaluate it against bioweapons, cybersecurity, and anti-distillation classifiers. Anvil found stronger bio jailbreaks than the human bug bounty in 23 of 24 question-classifier pairs within 24-48 hours, broke 118 of 124 internal cyber tasks (versus 75 for our previous harness), and elicited a substantial reasoning leak from anti-distillation classifiers after 435 requests, compared with 102,200 for expert humans. These results suggest automated red-teaming can be instrumental in evaluating and improving frontier safeguards.}
+}
+
 @misc{openthoughts_agent,
     abbr={Agent Data Recipe},
     preview={open_thoughts_agent.jpg},

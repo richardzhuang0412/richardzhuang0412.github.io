@@ -14,7 +14,7 @@ profile:
   image_hover: profile-photo-2.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>(Last Updated: 2026.09)</p>
+    <p>(Last Updated: 2026.12)</p>
 
 news: true # includes a list of news items
 latest_posts: false # includes a list of the newest posts
